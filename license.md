@@ -323,4 +323,4 @@ opening a support request.
 
 ---
 
-*palworld-reset-tool · Updated 2026-12-18 · Shared under the MIT License*
+*palworld-reset-tool · Updated 2026-12-19 · Shared under the MIT License*
